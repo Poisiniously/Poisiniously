@@ -1,6 +1,6 @@
-## Hey there!
+## Heyyyyyy there!
 
-I’m Poisiniously, a german student and web developer. I have the “The Programmagon” Organisation with my friends. 
+I’m Poisiniously, a german student and web developer. I’m active in the “The Programmagon” Organisation with my friends. 
 
 ### Here are a few facts:
 - 🔭 I’m currently working on [Poisiniously’s Smithy](https://github.com/Poisiniously/poisiniouslys-smithy) and several web projects. 
