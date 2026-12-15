@@ -15,4 +15,4 @@ I’m Poisiniously, a german student and web developer. I’m active in the “T
 [Modrinth](https://modrinth.com/user/Poisiniously) <br>
 [Youtube](https://www.youtube.com/@Poisiniously) <br>
 [Twitch](https://www.twitch.tv/poisiniously) <br>
-[Website](https://poisiniously.github.io/poisiniously-website/) <br>
+[Website](https://poisiniously.github.io/socials/) <br>
